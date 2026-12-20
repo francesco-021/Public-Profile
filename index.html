@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Francesco — Portfolio</title>
+  <link rel="canonical" href="https://francesco-021.github.io/Personal-Portfolio/">
+  <script>
+    const destination = new URL("https://francesco-021.github.io/Personal-Portfolio/");
+    destination.search = window.location.search;
+    destination.hash = window.location.hash;
+    window.location.replace(destination.href);
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://francesco-021.github.io/Personal-Portfolio/">
+</head>
+<body>
+  <p>This portfolio has moved. <a id="portfolio-link" href="https://francesco-021.github.io/Personal-Portfolio/">Visit Francesco’s portfolio</a>.</p>
+  <script>
+    document.getElementById("portfolio-link").href = destination.href;
+  </script>
+</body>
+</html>
